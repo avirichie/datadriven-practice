@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zesty_penguin_9829), commi
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-10-21 |
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Easy | 2026-10-20 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Easy | 2026-10-20 |
-| [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Medium | 2026-10-19 |
+| [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-10-19 |
 | [Service Alert Frequency](./practice/sql/service-alert-frequency) | SQL | Medium | 2026-10-17 |
 
 <!-- datadriven:index:end -->
