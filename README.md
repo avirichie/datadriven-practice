@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zesty_penguin_9829), commi
 |---|---|---|---|
 | [Deduplicate the Stream](./practice/sql/deduplicate-the-stream) | SQL | Easy | 2026-11-13 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-11-13 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-12 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-12 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-08 |
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-10-21 |
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Medium | 2026-10-20 |
