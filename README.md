@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zesty_penguin_9829), commi
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-10-20 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-10-20 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-10-19 |
-| [Service Alert Frequency](./practice/sql/service-alert-frequency) | SQL | Medium | 2026-10-17 |
+| [Noise Complaint](./practice/sql/noise-complaint) | SQL | Medium | 2026-10-17 |
 
 <!-- datadriven:index:end -->
 
